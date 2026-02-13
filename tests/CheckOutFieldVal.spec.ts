@@ -15,12 +15,12 @@ test('RequiredFieldValidations', async ({ page }) => {
   const checkout = new CheckoutPage(page);
   const data = purchaseData as PurchaseData;
 
-  await home.navigateToShop();
+  await home.shopnavigation();
   await home.clickshopNow();
-  await productList.selectProductAndGetDetails();
+  await productList.selectingproductanddetails();
   await details.selectSizeAndQuantity(data);
   await details.clickAddToCart();
   await details.ViewCartButton();
   await cart.clickCheckOutButton();
-  await checkout.verifyRequiredFieldValidations();
+  await checkout.verifyfieldrequiredvalidations();
 });

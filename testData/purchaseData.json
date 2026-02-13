@@ -1,8 +1,8 @@
 {
   "size": "M",
   "quantity": "2",
-  "email": "anu@test.com",
-  "address": "Test Address 1",
+  "emailaddress": "anu@test.com",
+  "address": "Test Adress 1",
   "city": "Test City",
   "state": "Test State",
   "zipCode": "123456",

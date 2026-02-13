@@ -18,7 +18,7 @@ export class Cart {
     await this.page.getByRole('button', { name: 'Delete item Men\'s Tech Shell' }).click();
    }
 
-  async verifyCartIsEmpty() {
+  async Emptycartvalidation() {
    await expect(this.page.getByRole('paragraph')).toContainText('Your  is empty.');
   }
 }

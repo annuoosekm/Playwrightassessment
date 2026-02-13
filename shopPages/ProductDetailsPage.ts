@@ -5,7 +5,7 @@ export class ProductDetailsPage {
   constructor(private page: Page) {}
 
   
-  async verifiytheDetailsPage() {
+  async verifiypagedetails() {
     await expect(this.page.getByRole('heading', { name: 'Men\'s Tech Shell Full-Zip' })).toContainText('Men\'s Tech Shell Full-Zip');
     
   }

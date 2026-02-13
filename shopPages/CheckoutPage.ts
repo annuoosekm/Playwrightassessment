@@ -33,7 +33,7 @@ export class CheckoutPage {
    await this.page.getByRole('link', { name: 'Finish' }).click();
 }
 
-async verifyRequiredFieldValidations() {
+async verifyfieldrequiredvalidations() {
     await this.page.getByRole('button', { name: 'Place Order' }).click();
     await expect(this.fieldError('accountEmail')).toHaveAttribute('error-message', 'Invalid Email');
     await expect(this.fieldError('accountPhone')).toHaveAttribute('error-message', 'Invalid Phone Number');

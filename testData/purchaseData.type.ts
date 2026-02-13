@@ -1,7 +1,7 @@
 export interface PurchaseData {
   size: string;
   quantity: string;
-  email: string;
+  emailaddress: string;
   address: string;
   city: string;
   state: string;

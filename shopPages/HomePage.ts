@@ -3,7 +3,7 @@ import { Page, expect } from '@playwright/test';
 export class HomePage {
   constructor(private page: Page) {}
 
-  async navigateToShop() {
+  async shopnavigation() {
     await this.page.goto('https://shop.polymer-project.org/');
     //Verifying the user is on Shop Home page
     await expect(this.page.getByRole('link', { name: 'SHOP Home' })).toBeVisible();

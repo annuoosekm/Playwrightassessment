@@ -15,10 +15,10 @@ test('E2E Purchase Flow', async ({ page }) => {
     const checkout = new CheckoutPage(page);
     const data = purchaseData as PurchaseData;
 
-  await home.navigateToShop();
+  await home.shopnavigation();
   await home.clickshopNow();
-  await productList.selectProductAndGetDetails();
-  await details.verifiytheDetailsPage();
+  await productList.selectingproductanddetails();
+  await details.ViewCartButton();
   await details.selectSizeAndQuantity(data);
   await details.clickAddToCart();
   await details.ViewCartButton();
