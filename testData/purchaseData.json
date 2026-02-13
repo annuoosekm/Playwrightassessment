@@ -1,15 +1,15 @@
 {
   "size": "M",
   "quantity": "2",
-  "email": "steffi@test.com",
+  "email": "anu@test.com",
   "address": "Test Address 1",
   "city": "Test City",
   "state": "Test State",
   "zipCode": "123456",
-  "phone": "1234567890",
-  "cardName": "test user",
+  "phone": "1234567899",
+  "cardName": "test users",
   "cardNumber": "1234567891234569",
-  "expiryMonth": "06",
+  "expiryMonth": "07",
   "expiryYear": "2020",
-  "cvv": "123"
+  "cvv": "124"
 }
